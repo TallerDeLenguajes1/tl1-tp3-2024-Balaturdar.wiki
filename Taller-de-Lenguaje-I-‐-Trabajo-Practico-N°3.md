@@ -1,5 +1,3 @@
-
-# Taller de Lenguaje I - Trabajo Practico N°3
 ## Ejercicio 6)
 
 - Una wiki es un sistema de gestión de contenidos en línea que permite a los usuarios crear, modificar y organizar fácilmente el contenido de una página web
